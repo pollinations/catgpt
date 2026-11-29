@@ -91,8 +91,9 @@ python3 -m http.server 8080 --directory dist
 `dist/` contains only the built website and its assets. The primary address is
 `https://catgpt.pollinations.app`; the `.ai` and legacy GitHub Pages addresses
 now redirect there. Legacy query strings and fragments are discarded to avoid
-forwarding credentials. `generated-examples/` preserves the
-repository's original image links. Shared links populate the prompt; generation
+forwarding credentials. Artwork is stored in `images/`. The build recreates
+the published `generated-examples/` image links and `/images/original.png`
+from those files. Shared links populate the prompt; generation
 starts only after a click. Example cards use bundled images and spend no Pollen.
 
 Deployment runs through **Deploy / Pollinations production** on the `production`
